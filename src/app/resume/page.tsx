@@ -38,9 +38,9 @@ export default function ResumePage() {
           </Link>
           
           <Link 
-            href="/assets/RESUME.pdf" 
+            href="/assets/Mazharul_Islam_Resume.pdf" 
             target="_blank"
-            download="Nurulla_Hasan_Resume.pdf"
+            download="Mazharul_Islam_Resume.pdf"
           >
             <Button 
               variant="hero" 
@@ -62,10 +62,10 @@ export default function ResumePage() {
             <div className="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
               <div>
                 <h1 className="text-3xl md:text-4xl font-black uppercase tracking-tighter mb-1">
-                  Nurulla <span className="text-primary">Hasan</span>
+                  Mazharul Islam <span className="text-primary">Rafi</span>
                 </h1>
                 <p className="text-sm md:text-base font-bold text-muted-foreground uppercase tracking-widest">
-                  Frontend-Focused MERN Stack Developer
+                  Backend Engineer | Web Application Developer
                 </p>
               </div>
               <div className="flex flex-col gap-1.5 text-left md:text-right md:items-end text-xs md:text-sm">
@@ -75,23 +75,20 @@ export default function ResumePage() {
                 </div>
                 <div className="flex items-center gap-2 text-muted-foreground font-medium">
                   <Phone className="w-3.5 h-3.5 text-primary" />
-                  +8801750974716
+                  +88 018511-61908
                 </div>
                 <div className="flex items-center gap-2 text-muted-foreground font-medium underline decoration-primary/30">
                   <Mail className="w-3.5 h-3.5 text-primary" />
-                  nurullahasan.dev@gmail.com
+                  mazharulrafi@gmail.com
                 </div>
               </div>
             </div>
 
             <div className="mt-6 pt-6 border-t border-border/50 flex flex-wrap gap-5">
-              <Link href="https://www.linkedin.com/in/nurulla-hasan/" target="_blank" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">
+              <Link href="https://www.linkedin.com/in/rafimazharul/" target="_blank" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">
                 <LinkedinIcon className="w-3.5 h-3.5" /> LinkedIn
               </Link>
-              <Link href="https://github.com/nurulla-hasan" target="_blank" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">
-                <GithubIcon className="w-3.5 h-3.5" /> GitHub
-              </Link>
-              <Link href="https://nurulla-hasan-portfolio-pink.vercel.app/" target="_blank" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">
+              <Link href="https://mazharul.bro.bd" target="_blank" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest hover:text-primary transition-colors">
                 <Globe className="w-3.5 h-3.5" /> Portfolio
               </Link>
             </div>
@@ -104,10 +101,10 @@ export default function ResumePage() {
               <section>
                 <h2 className="text-xl font-black uppercase tracking-widest mb-6 flex items-center gap-3">
                   <User className="w-5 h-5 text-primary" />
-                  Professional Summary
+                  Career Objective
                 </h2>
                 <p className="text-muted-foreground text-lg leading-relaxed font-medium">
-                  Frontend-focused MERN Stack Developer with 1+ year of experience building API-driven SaaS platforms and high-performance corporate websites. Expert in React, Next.js (App Router), TypeScript, and Tailwind CSS. Proven ability to engineer scalable UI architectures, optimize URL-driven states, and deliver SEO-friendly, production-ready web applications.
+                  To work with a positive attitude in an organization where I can prove myself by working in a challenging environment and explore my full potential by upholding the company objectives and fulfilling both organizational and personal goals.
                 </p>
               </section>
 
@@ -115,25 +112,40 @@ export default function ResumePage() {
               <section>
                 <h2 className="text-xl font-black uppercase tracking-widest mb-6 flex items-center gap-3">
                   <Briefcase className="w-5 h-5 text-primary" />
-                  Professional Experience
+                  Experience
                 </h2>
                 <div className="space-y-8">
                   <div className="relative pl-8 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-primary/30">
                     <div className="absolute -left-1 top-2 w-2 h-2 rounded-full bg-primary" />
                     <div className="flex flex-col md:flex-row justify-between mb-4">
                       <div>
-                        <h3 className="text-xl font-bold text-foreground">Frontend Developer</h3>
-                        <p className="text-primary font-bold">Betopia Group</p>
+                        <h3 className="text-xl font-bold text-foreground">Asst. Manager - Business Development</h3>
+                        <p className="text-primary font-bold">Softvence IT LTD.</p>
                       </div>
                       <div className="text-right md:text-right">
-                        <p className="font-bold text-sm uppercase tracking-widest">March 2025 – Present</p>
-                        <p className="text-xs text-muted-foreground">Dhaka, Bangladesh (On-site)</p>
+                        <p className="font-bold text-sm uppercase tracking-widest">Mar 2025 – Sep 2026</p>
                       </div>
                     </div>
                     <ul className="space-y-3 text-muted-foreground list-disc list-outside ml-4">
-                      <li>Engineered an optimized URL-state filtering hook (<Link href="https://github.com/nurulla-hasan/my_project_tools/blob/main/src/hooks/nextjs/useSmartFilter.ts" target="_blank" className="text-primary hover:underline font-bold"><code>useSmartFilter</code></Link>) for Next.js App Router with debounced navigation, cutting redundant API calls by 40%.</li>
-                      <li>Developed a centralized server-side <Link href="https://github.com/nurulla-hasan/my_project_tools/blob/main/src/lib/fetcher.ts" target="_blank" className="text-primary hover:underline font-bold">fetcher</Link> handling automated JWT validation and Next.js caching (<code>revalidateTag</code>), reducing API integration boilerplate by 30%.</li>
-                      <li>Built highly reusable frontend systems, including dynamic data tables with server-side pagination, protected routing, and API-integrated CRUD workflows.</li>
+                      <li>Specialize in analyzing Fiverr gigs and optimizing profiles to improve visibility, conversions, and sales.</li>
+                      <li>Focus on growing freelance accounts through strategic tweaks, smart positioning, and consistent performance tracking.</li>
+                    </ul>
+                  </div>
+
+                  <div className="relative pl-8 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-primary/30">
+                    <div className="absolute -left-1 top-2 w-2 h-2 rounded-full bg-primary" />
+                    <div className="flex flex-col md:flex-row justify-between mb-4">
+                      <div>
+                        <h3 className="text-xl font-bold text-foreground">Junior Accountant</h3>
+                        <p className="text-primary font-bold">Kohinoor & Company</p>
+                      </div>
+                      <div className="text-right md:text-right">
+                        <p className="font-bold text-sm uppercase tracking-widest">Feb 2024 – Nov 2024</p>
+                      </div>
+                    </div>
+                    <ul className="space-y-3 text-muted-foreground list-disc list-outside ml-4">
+                      <li>Served as the accountant for the company, responsible for maintaining all types of accounts.</li>
+                      <li>Prepared price quotations, handled work orders, and managed product inventories.</li>
                     </ul>
                   </div>
                 </div>
@@ -143,52 +155,36 @@ export default function ResumePage() {
               <section>
                 <h2 className="text-xl font-black uppercase tracking-widest mb-6 flex items-center gap-3">
                   <Zap className="w-5 h-5 text-primary" />
-                  Selected Projects
+                  Projects
                 </h2>
                 <div className="space-y-8">
                   <div className="group">
                     <div className="flex justify-between items-start mb-2">
-                      <h3 className="text-lg font-bold">Mess Management System</h3>
+                      <h3 className="text-lg font-bold">Fooduzz</h3>
                       <div className="flex gap-4">
-                        <Link href="https://mess-os-client.vercel.app" target="_blank" className="text-xs font-bold text-primary hover:underline">Live Demo</Link>
-                        <Link href="https://github.com/nurulla-hasan/mess_os_client" target="_blank" className="text-xs font-bold text-primary hover:underline">Client GitHub</Link>
-                        <Link href="https://github.com/nurulla-hasan/mess_os_server" target="_blank" className="text-xs font-bold text-primary hover:underline">Server GitHub</Link>
+                        <Link href="https://chef-recipe-hunter-c9371.web.app/" target="_blank" className="text-xs font-bold text-primary hover:underline">Live Demo</Link>
+                        <Link href="https://github.com/rafimazharul/fooduzziclient" target="_blank" className="text-xs font-bold text-primary hover:underline">Client GitHub</Link>
+                        <Link href="https://github.com/rafimazharul/fooduzziserver" target="_blank" className="text-xs font-bold text-primary hover:underline">Server GitHub</Link>
                       </div>
                     </div>
-                    <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-3">Next.js, TypeScript, Tailwind CSS, shadcn/ui, Express.js, MongoDB</p>
+                    <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-3">React.js, Firebase, Express.js</p>
                     <ul className="space-y-2 text-muted-foreground text-sm list-disc list-outside ml-4">
-                      <li>Architected a multi-tenant SaaS platform featuring a complex financial engine for automated monthly billing, dynamic meal rates, and equal-share overhead division.</li>
-                      <li>Integrated an AI-powered menu planner and market scheduler that automates daily grocery lists based on budget limits and dietary preferences.</li>
+                      <li>A web app project that lets users find and view cooking recipes.</li>
                     </ul>
                   </div>
 
                   <div className="group">
                     <div className="flex justify-between items-start mb-2">
-                      <h3 className="text-lg font-bold">MentorIP Law Firm</h3>
+                      <h3 className="text-lg font-bold">ToyPlanet</h3>
                       <div className="flex gap-4">
-                        <Link href="https://mentorip.com" target="_blank" className="text-xs font-bold text-primary hover:underline">Live Demo</Link>
-                        <Link href="https://github.com/nurulla-hasan/mentorip_website" target="_blank" className="text-xs font-bold text-primary hover:underline">GitHub</Link>
+                        <Link href="https://toy-marketplace-bb34b.web.app/" target="_blank" className="text-xs font-bold text-primary hover:underline">Live Demo</Link>
+                        <Link href="https://github.com/rafimazharul/toyplanetclient" target="_blank" className="text-xs font-bold text-primary hover:underline">Client GitHub</Link>
+                        <Link href="https://github.com/rafimazharul/toyplanetserver" target="_blank" className="text-xs font-bold text-primary hover:underline">Server GitHub</Link>
                       </div>
                     </div>
-                    <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-3">Next.js, TypeScript, Tailwind CSS, shadcn/ui</p>
+                    <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-3">React.js, Firebase, Express.js, MongoDB</p>
                     <ul className="space-y-2 text-muted-foreground text-sm list-disc list-outside ml-4">
-                      <li>Developed a high-performance corporate website featuring advanced JSON-LD SEO schema, dynamic HTML Table of Contents parsing, and a ⌘K global command palette.</li>
-                      <li>Enhanced user navigation and UX by integrating a session-aware AI chatbot and implementing On-Demand ISR (<code>revalidateTag</code>) for optimal content caching.</li>
-                    </ul>
-                  </div>
-
-                  <div className="group">
-                    <div className="flex justify-between items-start mb-2">
-                      <h3 className="text-lg font-bold">Mouza Map & Land Area Calculator</h3>
-                      <div className="flex gap-4">
-                        <Link href="https://mouza-map-calculation.vercel.app/" target="_blank" className="text-xs font-bold text-primary hover:underline">Live Demo</Link>
-                        <Link href="https://github.com/nurulla-hasan/mouza-map-calculation" target="_blank" className="text-xs font-bold text-primary hover:underline">GitHub</Link>
-                      </div>
-                    </div>
-                    <p className="text-xs font-bold text-muted-foreground uppercase tracking-widest mb-3">React, Konva.js, Zustand, jsPDF</p>
-                    <ul className="space-y-2 text-muted-foreground text-sm list-disc list-outside ml-4">
-                      <li>Engineered a high-performance 2D geospatial plotting tool using Konva.js, executing complex Shoelace algorithms to convert raw pixel distances into exact physical land areas (SqFt, Shotok).</li>
-                      <li>Implemented a custom physics-based repulsion algorithm to prevent label overlapping and integrated client-side PDF processing (pdfjs), delivering instant, scale-accurate A4 reports without server overhead.</li>
+                      <li>An online toy marketplace web app where users can view, add, and manage toy products.</li>
                     </ul>
                   </div>
                 </div>
@@ -201,29 +197,37 @@ export default function ResumePage() {
               <section>
                 <h2 className="text-base font-black uppercase tracking-widest mb-5 flex items-center gap-2">
                   <Wrench className="w-4 h-4 text-primary" />
-                  Technical Skills
+                  Professional Skills
                 </h2>
                 <div className="space-y-6">
                   <div>
-                    <h3 className="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Frontend</h3>
+                    <h3 className="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Hard Skills</h3>
                     <div className="flex flex-wrap gap-2">
-                      {["React.js", "Next.js App Router", "TypeScript", "JavaScript ES6+", "Tailwind CSS", "shadcn/ui", "Konva.js", "Framer Motion"].map(s => (
+                      {["Management Skills", "Leadership", "Problem-Solving Ability"].map(s => (
                         <span key={s} className="px-3 py-1 bg-muted/20 border border-border rounded-md text-[10px] font-bold uppercase tracking-widest">{s}</span>
                       ))}
                     </div>
                   </div>
                   <div>
-                    <h3 className="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Backend</h3>
+                    <h3 className="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Programming Languages</h3>
                     <div className="flex flex-wrap gap-2">
-                      {["Node.js", "Express.js", "MongoDB", "Mongoose", "REST APIs", "JWT"].map(s => (
+                      {["JavaScript", "C Programming", "C++", "Python"].map(s => (
                         <span key={s} className="px-3 py-1 bg-muted/20 border border-border rounded-md text-[10px] font-bold uppercase tracking-widest">{s}</span>
                       ))}
                     </div>
                   </div>
                   <div>
-                    <h3 className="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">State & Data</h3>
+                    <h3 className="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Expertise</h3>
                     <div className="flex flex-wrap gap-2">
-                      {["Zustand", "Redux Toolkit", "TanStack Query", "TanStack Table", "React Hook Form", "Zod"].map(s => (
+                      {["HTML", "CSS", "Bootstrap", "Tailwind CSS", "React JS"].map(s => (
+                        <span key={s} className="px-3 py-1 bg-muted/20 border border-border rounded-md text-[10px] font-bold uppercase tracking-widest">{s}</span>
+                      ))}
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Familiar</h3>
+                    <div className="flex flex-wrap gap-2">
+                      {["Express JS", "MongoDB"].map(s => (
                         <span key={s} className="px-3 py-1 bg-muted/20 border border-border rounded-md text-[10px] font-bold uppercase tracking-widest">{s}</span>
                       ))}
                     </div>
@@ -231,7 +235,7 @@ export default function ResumePage() {
                   <div>
                     <h3 className="text-xs font-black uppercase tracking-[0.2em] text-primary mb-3">Tools</h3>
                     <div className="flex flex-wrap gap-2">
-                      {["Git", "GitHub", "Vercel", "jsPDF", "pnpm", "npm"].map(s => (
+                      {["VS Code", "Git Bash", "GitHub", "NPM", "Chrome DevTools"].map(s => (
                         <span key={s} className="px-3 py-1 bg-muted/20 border border-border rounded-md text-[10px] font-bold uppercase tracking-widest">{s}</span>
                       ))}
                     </div>
@@ -247,38 +251,29 @@ export default function ResumePage() {
                 </h2>
                 <div className="space-y-4">
                   <div>
-                    <h3 className="text-sm font-bold text-foreground">Diploma in Engineering</h3>
-                    <p className="text-xs text-muted-foreground font-bold">Hajigonj Polytechnic Institute</p>
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-primary mt-1">2018-2022</p>
-                  </div>
-                </div>
-              </section>
-
-              {/* Education */}
-              <section>
-                <h2 className="text-base font-black uppercase tracking-widest mb-5 flex items-center gap-2">
-                  <GraduationCap className="w-4 h-4 text-primary" />
-                  Education
-                </h2>
-                <div className="space-y-4">
-                  <div>
-                    <h3 className="text-sm font-bold text-foreground">BSc in Engineering</h3>
+                    <h3 className="text-sm font-bold text-foreground">B.Sc in Engineering - CSE</h3>
                     <p className="text-xs text-muted-foreground font-bold">World University of Bangladesh</p>
-                    <p className="text-[10px] font-bold uppercase tracking-widest text-primary mt-1">2024-present</p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground mt-1">Semester 8th | CGPA: 3.46/4.00 (Till 7th Semester)</p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-primary mt-1">2024 - Present</p>
+                  </div>
+                  <div>
+                    <h3 className="text-sm font-bold text-foreground">Diploma in Engineering - Computer Technology</h3>
+                    <p className="text-xs text-muted-foreground font-bold">Hajigonj Polytechnic Institute</p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-muted-foreground mt-1">CGPA: 3.76/4.00 | Bangladesh Technical Education Board</p>
+                    <p className="text-[10px] font-bold uppercase tracking-widest text-primary mt-1">2018 - 2022</p>
                   </div>
                 </div>
               </section>
 
-              {/* Training */}
+              {/* Certifications */}
               <section>
                 <h2 className="text-base font-black uppercase tracking-widest mb-5 flex items-center gap-2">
                   <Zap className="w-4 h-4 text-primary" />
-                  Additional Training
+                  Certifications
                 </h2>
-                <div className="space-y-4">
-                  <p className="text-sm text-muted-foreground font-medium">
-                    Programming Hero — Level 1 completed, currently continuing Phitron.io
-                  </p>
+                <div className="space-y-2">
+                  <p className="text-sm text-muted-foreground font-medium">Web Design and Development — Genuity Training</p>
+                  <p className="text-sm text-muted-foreground font-medium">Complete Web Development — Programming Hero</p>
                 </div>
               </section>
 
@@ -290,12 +285,12 @@ export default function ResumePage() {
                 </h2>
                 <div className="space-y-2 text-sm font-bold">
                   <div className="flex justify-between">
-                    <span className="uppercase tracking-widest text-muted-foreground">English</span>
-                    <span className="text-primary">Comfortable</span>
+                    <span className="uppercase tracking-widest text-muted-foreground">Bengali</span>
+                    <span className="text-primary">Fluent</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="uppercase tracking-widest text-muted-foreground">Bangla</span>
-                    <span className="text-primary">Native</span>
+                    <span className="uppercase tracking-widest text-muted-foreground">English</span>
+                    <span className="text-primary">Fluent</span>
                   </div>
                 </div>
               </section>
