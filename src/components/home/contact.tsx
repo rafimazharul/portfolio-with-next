@@ -123,7 +123,7 @@ export function Contact() {
                       <FieldLabel className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Mobile Number</FieldLabel>
                       <Input 
                         type="tel"
-                        placeholder="01700000000"
+                        placeholder="01800000000"
                         {...form.register("number")}
                         className="bg-background border-border rounded-lg h-11 px-4 focus:ring-1 focus:ring-primary/30 text-base font-bold"
                       />
@@ -200,8 +200,8 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1">Phone</p>
-                  <a href="tel:+8801731512984" className="text-sm font-black text-foreground hover:text-primary transition-colors block leading-tight">
-                    +8801731512984
+                  <a href="tel:+8801851161908" className="text-sm font-black text-foreground hover:text-primary transition-colors block leading-tight">
+                    +8801851161908
                   </a>
                 </div>
               </div>
@@ -211,7 +211,7 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1">Location</p>
-                  <p className="text-sm font-black text-foreground leading-tight">Bangladesh</p>
+                  <p className="text-sm font-black text-foreground leading-tight">Dhaka,Bangladesh</p>
                 </div>
               </div>
             </div>

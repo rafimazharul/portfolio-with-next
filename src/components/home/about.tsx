@@ -9,9 +9,18 @@ const STATS = [
 
 const EDUCATION = [
   {
-    institution: "Dinajpur Polytechnic Institute",
+    institution: "Hajigonj Polytechnic Institute",
     degree: "Diploma in Engineering",
-    duration: "2021 – 2024",
+    duration: "2018 – 2022",
+    icon: <GraduationCap className="w-6 h-6 text-primary" />
+  }
+];
+
+const EDUCATION2 = [
+  {
+    institution: "World University of Bangladesh",
+    degree: "BSc in Computer Science & Engineering",
+    duration: "2024 – Running",
     icon: <GraduationCap className="w-6 h-6 text-primary" />
   }
 ];
@@ -19,9 +28,11 @@ const EDUCATION = [
 const TRAINING = [
   {
     platform: "Programming Hero",
-    status: "Level 1 Completed, Level 2 Continuing",
+    status: "Complete Web Development - Batch 7",
     icon: <Award className="w-6 h-6 text-primary" />
   }
+
+
 ];
 
 const LANGUAGES = [
@@ -119,7 +130,26 @@ export function About() {
                     <p className="text-muted-foreground font-medium">{edu.institution}</p>
                   </div>
                 ))}
+
+                {EDUCATION2.map((edu) => (
+                  <div 
+                    key={edu.institution}
+                    className="premium-shadow group relative p-6 border border-border bg-muted/20 rounded-xl transition-all hover:border-primary/30 hover:bg-muted/30"
+                  >
+                    <div className="flex justify-between items-start mb-2">
+                      <h5 className="text-lg font-bold text-foreground group-hover:text-primary transition-colors">
+                        {edu.degree}
+                      </h5>
+                      <span className="text-sm font-medium text-primary border border-primary/20 rounded-md px-3 py-1 shrink-0 ml-3">
+                        {edu.duration}
+                      </span>
+                    </div>
+                    <p className="text-muted-foreground font-medium">{edu.institution}</p>
+                  </div>
+                ))}
               </div>
+
+              
             </div>
 
             {/* Training */}

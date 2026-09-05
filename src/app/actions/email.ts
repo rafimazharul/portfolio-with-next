@@ -16,7 +16,7 @@ export async function sendEmail(formData: {
   try {
     const { data, error } = await resend.emails.send({
       from: "Rafi Portfolio <onboarding@resend.dev>",
-      to: ["nurullahasan.dev@gmail.com"],
+      to: ["mazharulrafi@gmail.com"],
       subject: `📩 ${subject} | Portfolio Contact`,
       replyTo: email,
       html: `

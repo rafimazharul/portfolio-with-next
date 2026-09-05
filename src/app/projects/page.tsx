@@ -9,11 +9,11 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Explore the projects built by Nurulla Hasan — modern web applications using React, Next.js, TypeScript, Node.js and more.",
+    "Explore the projects built by Mazharul Islam — modern web applications using React, Next.js, TypeScript, Node.js and more.",
   openGraph: {
-    title: "Projects | Nurulla Hasan",
+    title: "Projects | Mazharul Islam",
     description:
-      "A curated collection of web development projects by Nurulla Hasan.",
+      "A curated collection of web development projects by Mazharul Islam.",
   },
 };
 

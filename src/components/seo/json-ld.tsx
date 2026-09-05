@@ -1,5 +1,5 @@
 export function JsonLd() {
-  const baseUrl = "https://nurulla-hasan-portfolio-pink.vercel.app";
+  const baseUrl = "https://mazharul.bro.bd";
 
   const personSchema = {
     "@context": "https://schema.org",
@@ -11,8 +11,8 @@ export function JsonLd() {
     description:
       "Frontend-Focused MERN Stack Developer specializing in building modern web applications with React, Next.js, and Node.js.",
     sameAs: [
-      "https://github.com/nurulla-hasan",
-      "https://www.linkedin.com/in/nurulla-hasan",
+      "https://github.com/rafimazharul",
+      "https://www.linkedin.com/in/rafimazharul",
     ],
     knowsAbout: [
       "React",
