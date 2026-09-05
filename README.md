@@ -19,6 +19,13 @@
 
 ---
 
+## Contact form setup
+
+The contact form sends messages through Resend. Create a local `.env.local` file
+from `.env.example` and set `RESEND_API_KEY` to an API key from your Resend
+account. Add the same variable to the environment used by your deployment.
+
+
 ## 👨‍💻 About Me
 
 ```ts

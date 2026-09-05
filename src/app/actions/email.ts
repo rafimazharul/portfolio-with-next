@@ -2,8 +2,6 @@
 
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function sendEmail(formData: {
   name: string;
   email: string;
@@ -14,6 +12,17 @@ export async function sendEmail(formData: {
   const { name, email, number, subject, message } = formData;
 
   try {
+    const apiKey = process.env.RESEND_API_KEY;
+
+    if (!apiKey) {
+      console.error("Email configuration error: RESEND_API_KEY is not set.");
+      return {
+        success: false,
+        error: "Email service is not configured. Please try again later.",
+      };
+    }
+
+    const resend = new Resend(apiKey);
     const { data, error } = await resend.emails.send({
       from: "Rafi Portfolio <onboarding@resend.dev>",
       to: ["mazharulrafi@gmail.com"],
