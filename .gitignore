@@ -21,6 +21,7 @@ npm.cmd install# See https://help.github.com/articles/ignoring-files/ for more a
 # production
 /build
 .env.local
+.env.example
 
 # misc
 .DS_Store
