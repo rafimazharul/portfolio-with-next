@@ -1,6 +1,6 @@
 
 <!-- Banner Header -->
-![Mazharul Islam Rafi](banner.jpeg)
+![Mazharul Islam Rafi](banner.png)
 
 <div align="center">
 
