@@ -44,12 +44,12 @@ export function SectionHeader({
       </div>
       
       {link && (
-        <Link href={link.href}>
-          <Button variant="nav" className="group">
+        <Button variant="nav" className="group" asChild>
+          <Link href={link.href}>
             {link.label}
             <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
-          </Button>
-        </Link>
+          </Link>
+        </Button>
       )}
     </div>
   );

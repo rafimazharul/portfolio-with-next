@@ -1,26 +1,25 @@
-import { MetadataRoute } from 'next'
-
-const baseUrl = 'https://nurulla-hasan-portfolio-pink.vercel.app'
+import { MetadataRoute } from "next";
+import { SITE_CONFIG } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: baseUrl,
+      url: SITE_CONFIG.url,
       lastModified: new Date(),
-      changeFrequency: 'monthly',
+      changeFrequency: "monthly",
       priority: 1,
     },
     {
-      url: `${baseUrl}/projects`,
+      url: `${SITE_CONFIG.url}/projects`,
       lastModified: new Date(),
-      changeFrequency: 'weekly',
+      changeFrequency: "weekly",
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/resume`,
+      url: `${SITE_CONFIG.url}/resume`,
       lastModified: new Date(),
-      changeFrequency: 'monthly',
+      changeFrequency: "monthly",
       priority: 0.8,
     },
-  ]
+  ];
 }

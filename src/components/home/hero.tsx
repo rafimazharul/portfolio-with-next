@@ -4,7 +4,7 @@ import Image from "next/image";
 import { Rocket, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Typewriter } from "@/components/ui/typewriter";
-import Link from "next/link";
+import { SITE_CONFIG } from "@/lib/site";
 
 const ROLES = [
   "Frontend Developer",
@@ -52,12 +52,14 @@ export function Hero() {
 
           {/* Heading */}
           <div className="mt-6 space-y-1">
-            <h1 className="text-[25px] font-bold leading-tight md:leading-22 text-foreground sm:text-[30px] md:text-[40px] xl:text-[50px]">
-              Hello, It&apos;s Me
+            <h1 className="font-bold leading-tight md:leading-22">
+              <span className="block text-[25px] text-foreground sm:text-[30px] md:text-[40px] xl:text-[50px]">
+                Hello, It&apos;s Me
+              </span>
+              <span className="block text-[40px] text-primary sm:text-[56px] md:text-[74px] xl:text-[86px]">
+                {SITE_CONFIG.name}
+              </span>
             </h1>
-            <h2 className="text-[40px] font-bold leading-tight md:leading-22 sm:text-[56px] md:text-[74px] xl:text-[86px]">
-              <span className="text-primary">Mazharul Islam Rafi</span>
-            </h2>
           </div>
 
           {/* Experience & Location Badges */}
@@ -102,16 +104,17 @@ export function Hero() {
               View Projects
             </Button>
 
-            <Link 
-              href="/assets/RESUME.pdf" 
-              target="_blank"
-              download="Rafi_Resume.pdf"
-            >
-              <Button variant="nav">
+            <Button variant="nav" asChild>
+              <a
+                href={SITE_CONFIG.resumePath}
+                target="_blank"
+                rel="noopener noreferrer"
+                download={SITE_CONFIG.resumeDownloadName}
+              >
                 <Download className="mr-2 h-4 w-4" />
                 Download CV
-              </Button>
-            </Link>
+              </a>
+            </Button>
           </div>
         </div>
 
@@ -125,17 +128,16 @@ export function Hero() {
               {/* Light Mode Avatar */}
               <Image
                 src="/light-avatar.png"
-                alt="Rafi"
+                alt={SITE_CONFIG.name}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 620px"
-                priority
                 className="object-contain object-bottom drop-shadow-[0_20px_50px_rgba(0,0,0,0.12)] block dark:hidden"
               />
 
               {/* Dark Mode Avatar */}
               <Image
                 src="/without-bg.png"
-                alt="Rafi"
+                alt={SITE_CONFIG.name}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 620px"
                 priority

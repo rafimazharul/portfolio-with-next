@@ -19,6 +19,7 @@ import {
   CardTitle 
 } from "@/components/ui/card";
 import { SectionHeader } from "@/components/ui/section-header";
+import { SITE_CONFIG } from "@/lib/site";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
@@ -95,8 +96,9 @@ export function Contact() {
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <Field data-invalid={!!errors.name}>
-                      <FieldLabel className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Full Name</FieldLabel>
+                      <FieldLabel htmlFor="contact-name" className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Full Name</FieldLabel>
                       <Input 
+                        id="contact-name"
                         placeholder="Mazharul Islam Rafi"
                         {...form.register("name")}
                         className="bg-background border-border rounded-lg h-11 px-4 focus:ring-1 focus:ring-primary/30 text-base font-bold"
@@ -106,8 +108,9 @@ export function Contact() {
                       </FieldError>
                     </Field>
                     <Field data-invalid={!!errors.email}>
-                      <FieldLabel className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Email Address</FieldLabel>
+                      <FieldLabel htmlFor="contact-email" className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Email Address</FieldLabel>
                       <Input 
+                        id="contact-email"
                         type="email" 
                         placeholder="you@example.com"
                         {...form.register("email")}
@@ -120,8 +123,9 @@ export function Contact() {
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <Field data-invalid={!!errors.number}>
-                      <FieldLabel className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Mobile Number</FieldLabel>
+                      <FieldLabel htmlFor="contact-number" className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Mobile Number</FieldLabel>
                       <Input 
+                        id="contact-number"
                         type="tel"
                         placeholder="01800000000"
                         {...form.register("number")}
@@ -132,8 +136,9 @@ export function Contact() {
                       </FieldError>
                     </Field>
                     <Field data-invalid={!!errors.subject}>
-                      <FieldLabel className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Email Subject</FieldLabel>
+                      <FieldLabel htmlFor="contact-subject" className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Email Subject</FieldLabel>
                       <Input 
+                        id="contact-subject"
                         placeholder="Project Inquiry"
                         {...form.register("subject")}
                         className="bg-background border-border rounded-lg h-11 px-4 focus:ring-1 focus:ring-primary/30 text-base font-bold"
@@ -144,8 +149,9 @@ export function Contact() {
                     </Field>
                   </div>
                   <Field data-invalid={!!errors.message}>
-                    <FieldLabel className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Your Message</FieldLabel>
+                    <FieldLabel htmlFor="contact-message" className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1.5 block">Your Message</FieldLabel>
                     <Textarea 
+                      id="contact-message"
                       placeholder="Tell me about your project or idea"
                       {...form.register("message")}
                       className="h-32 bg-background border-border rounded-lg px-4 py-3 focus:ring-1 focus:ring-primary/30 resize-none text-base font-bold"
@@ -186,8 +192,8 @@ export function Contact() {
               </div>
               <div className="min-w-0">
                 <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1">Email</p>
-                <a href="mailto:rafimazharul@gmail.com" className="text-sm font-black text-foreground hover:text-primary transition-colors block truncate leading-tight">
-                  rafimazharul@gmail.com
+                <a href={`mailto:${SITE_CONFIG.email}`} className="text-sm font-black text-foreground hover:text-primary transition-colors block truncate leading-tight">
+                  {SITE_CONFIG.email}
                 </a>
               </div>
             </div>
@@ -200,8 +206,8 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1">Phone</p>
-                  <a href="tel:+8801851161908" className="text-sm font-black text-foreground hover:text-primary transition-colors block leading-tight">
-                    +8801851161908
+                  <a href={`tel:${SITE_CONFIG.phone}`} className="text-sm font-black text-foreground hover:text-primary transition-colors block leading-tight">
+                    {SITE_CONFIG.phone}
                   </a>
                 </div>
               </div>
@@ -211,7 +217,7 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground mb-1">Location</p>
-                  <p className="text-sm font-black text-foreground leading-tight">Dhaka,Bangladesh</p>
+                  <p className="text-sm font-black text-foreground leading-tight">{SITE_CONFIG.location}</p>
                 </div>
               </div>
             </div>

@@ -22,19 +22,22 @@ import {
   MIRLogo,
 } from "@/components/ui/icons";
 
+import { SITE_CONFIG } from "@/lib/site";
+
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "About", href: "/#about" },
   { name: "Services", href: "/#services" },
+  { name: "Experience", href: "/#experience" },
   { name: "Projects", href: "/#projects" },
   { name: "Contact", href: "/#contact" },
 ];
 
 const socialLinks = [
-  { icon: GithubIcon, href: "https://github.com/rafimazharul" },
-  { icon: LinkedinIcon, href: "https://www.linkedin.com/in/rafimazharul/" },
-  { icon: InstagramIcon, href: "https://www.instagram.com/rafi_lostinthoughts/" },
-  { icon: XIcon, href: "https://www.x.com/rafimazharul" },
+  { label: "GitHub", icon: GithubIcon, href: SITE_CONFIG.social.github },
+  { label: "LinkedIn", icon: LinkedinIcon, href: SITE_CONFIG.social.linkedin },
+  { label: "Instagram", icon: InstagramIcon, href: SITE_CONFIG.social.instagram },
+  { label: "X", icon: XIcon, href: SITE_CONFIG.social.x },
 ];
 
 export function Navbar() {
@@ -46,7 +49,7 @@ export function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
     };
-    window.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
@@ -102,6 +105,7 @@ export function Navbar() {
         <Link 
           href="/" 
           scroll={false}
+          aria-label={`${SITE_CONFIG.name} — Home`}
           onClick={(e) => handleNavLinkClick(e, "/")}
           className="group transition-all duration-300 shrink-0"
         >
@@ -139,17 +143,17 @@ export function Navbar() {
           <div className="hidden lg:block">
             <ModeToggle variant="nav" />
           </div>
-          <Link href="/resume" scroll={false}>
-            <Button variant="hero" className="hidden md:flex transition-all">
+          <Button variant="hero" className="hidden md:flex transition-all" asChild>
+            <Link href="/resume" scroll={false}>
               <Send className="w-4 h-4 mr-2 fill-current" />
               Resume
-            </Button>
-          </Link>
+            </Link>
+          </Button>
 
           {/* Mobile Menu Toggle */}
           <Sheet open={isOpen} onOpenChange={setIsOpen}>
             <SheetTrigger asChild>
-              <Button variant="nav" size="icon-sm" className="lg:hidden">
+              <Button variant="nav" size="icon-sm" className="lg:hidden" aria-label="Open navigation menu">
                 <Menu className="w-6 h-6 text-foreground" />
               </Button>
             </SheetTrigger>
@@ -230,11 +234,13 @@ export function Navbar() {
                     Connect
                   </p>
                   <div className="flex gap-3">
-                    {socialLinks.map((social, idx) => (
+                    {socialLinks.map((social) => (
                       <Link
-                        key={idx}
+                        key={social.label}
                         href={social.href}
                         target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={social.label}
                         className="w-10 h-10 rounded-lg border border-border bg-primary/5 flex items-center justify-center text-foreground hover:border-primary hover:text-primary transition-all cursor-pointer"
                       >
                         <social.icon className="w-5 h-5 stroke-[1.5px]" />
@@ -245,12 +251,12 @@ export function Navbar() {
               </div>
 
               <div className="p-6 border-t border-border/50 bg-muted/10 relative z-10">
-                <Link href="/resume" onClick={() => setIsOpen(false)}>
-                  <Button variant="hero" className="w-full">
+                <Button variant="hero" className="w-full" asChild>
+                  <Link href="/resume" onClick={() => setIsOpen(false)}>
                     <Send className="w-4 h-4 mr-2 fill-current" />
                     Resume
-                  </Button>
-                </Link>
+                  </Link>
+                </Button>
                 <p className="text-center text-[9px] font-medium text-muted-foreground mt-3 uppercase tracking-widest opacity-60">
                   Dhaka, Bangladesh
                 </p>

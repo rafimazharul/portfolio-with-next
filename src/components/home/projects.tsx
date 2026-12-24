@@ -1,13 +1,16 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 import { GithubIcon } from "@/components/ui/icons";
 import { SectionHeader } from "@/components/ui/section-header";
+import { Button } from "@/components/ui/button";
+import { getProjects } from "@/lib/portfolio-data";
 
-import { PROJECTS } from "@/lib/data";
-import Link from "next/link";
-import { Button } from "../ui/button";
+export async function Projects() {
+  const allProjects = await getProjects();
+  const featured = allProjects.filter((p) => p.featured);
+  const displayed = (featured.length > 0 ? featured : allProjects).slice(0, 3);
 
-export function Projects() {
   return (
     <section
       id="projects"
@@ -17,22 +20,20 @@ export function Projects() {
       <div className="absolute top-1/2 left-0 -translate-x-1/2 -translate-y-1/2 w-150 h-150 bg-primary/15 dark:bg-primary/40 rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 lg:px-10 relative z-10">
-        <SectionHeader 
+        <SectionHeader
           badge="Selected Work"
           title="Featured"
           titleAccent="Projects"
-          description="Explore a collection of my recent work, focusing on large-scale dashboard systems, reusable component libraries, and full-stack applications built with modern tools."
+          description="Explore a collection of my recent work, focusing on modern web apps, responsive interfaces, and full-stack MERN projects."
           link={{ href: "/projects", label: "View All Projects" }}
         />
 
         <div className="flex flex-col gap-0">
-          {PROJECTS.slice(0, 3).map((project, index) => (
+          {displayed.map((project, index) => (
             <div
-              key={project.title}
+              key={project.id}
               className={`group relative grid grid-cols-1 lg:grid-cols-2 gap-8 items-center py-12 ${
                 index !== 0 ? "border-t" : ""
-              } ${
-                index % 2 !== 0 ? "lg:flex-row-reverse" : ""
               }`}
             >
               {/* Project Image Container */}
@@ -45,9 +46,10 @@ export function Projects() {
                   src={project.image}
                   alt={project.title}
                   fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  unoptimized={project.image.startsWith("http")}
                   className="object-contain"
                 />
-                {/* Overlay on hover */}
                 <div className="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               </div>
 
@@ -77,16 +79,16 @@ export function Projects() {
                 </p>
 
                 <div className="flex items-center gap-4">
-                  <Link href={project.liveUrl} target="_blank">
-                    <Button variant="hero" size="sm" className="">
+                  <Button variant="hero" size="sm" asChild>
+                    <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer">
                       Live Demo <ExternalLink />
-                    </Button>
-                  </Link>
-                  <Link href={project.githubUrl} target="_blank">
-                    <Button variant="nav" size="sm" className="">
+                    </Link>
+                  </Button>
+                  <Button variant="nav" size="sm" asChild>
+                    <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
                       Source Code <GithubIcon />
-                    </Button>
-                  </Link>
+                    </Link>
+                  </Button>
                 </div>
               </div>
             </div>

@@ -7,7 +7,7 @@ export const PROJECTS = [
     image: "/assets/fooduzzi.png",
     tags: ["React", "Tailwind CSS", "Firebase", "Express.js"],
     liveUrl: "https://chef-recipe-hunter-c9371.web.app/",
-    githubUrl: "https://github.com/weirdRafi/fooduzziclient",
+    githubUrl: "https://github.com/rafimazharul/fooduzziclient",
   },
   {
     id: "toy-planet",
@@ -17,7 +17,7 @@ export const PROJECTS = [
     image: "/assets/toy-planet.png",
     tags: ["React", "Node.js", "MongoDB", "Tailwind CSS", "Firebase"],
     liveUrl: "https://toy-marketplace-bb34b.web.app/",
-    githubUrl: "https://github.com/weirdRafi/toyplanetclient",
+    githubUrl: "https://github.com/rafimazharul/toyplanetclient",
   },
   {
     id: "nexes-job",
@@ -27,6 +27,6 @@ export const PROJECTS = [
     image: "/assets/nexes-job.png",
     tags: ["React", "Recharts", "JavaScript", "Tailwind CSS"],
     liveUrl: "https://leafy-peony-90b122.netlify.app/",
-    githubUrl: "https://github.com/weirdRafi/assignment-9",
+    githubUrl: "https://github.com/rafimazharul/assignment-9",
   },
 ];

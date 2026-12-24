@@ -1,27 +1,28 @@
 "use client";
 
 import * as React from "react";
-import { GithubIcon, LinkedinIcon, XIcon, InstagramIcon, FacebookIcon } from "@/components/ui/icons";
+import { GithubIcon, LinkedinIcon, InstagramIcon, FacebookIcon } from "@/components/ui/icons";
+import { SITE_CONFIG } from "@/lib/site";
 
 const SOCIALS = [
   {
     label: "GitHub",
-    href: "https://github.com/rafimazharul",
+    href: SITE_CONFIG.social.github,
     icon: GithubIcon,
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/rafimazharul/",
+    href: SITE_CONFIG.social.linkedin,
     icon: LinkedinIcon,
   },
   {
     label: "Instagram",
-    href: "https://www.instagram.com/rafi_lostinthoughts/",
+    href: SITE_CONFIG.social.instagram,
     icon: InstagramIcon,
   },
   {
     label: "Facebook",
-    href: "https://www.facebook.com/rafimazharul",
+    href: SITE_CONFIG.social.facebook,
     icon: FacebookIcon,
   },
 ];
@@ -37,13 +38,14 @@ export function SocialSidebar() {
             href={social.href}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={social.label}
             className="group relative flex items-center justify-center p-2 transition-all duration-300 hover:-translate-y-1"
           >
             {/* Glow Background */}
             <div className="absolute inset-0 bg-primary/0 rounded-full blur-md group-hover:bg-primary/20 transition-all duration-500" />
-            
-            <social.icon 
-              className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors duration-300 relative z-10" 
+
+            <social.icon
+              className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors duration-300 relative z-10"
               strokeWidth={1.5}
             />
 

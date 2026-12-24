@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect } from "react";
@@ -9,23 +8,27 @@ export default function SmoothScrollProvider({ children }: { children: React.Rea
   const pathname = usePathname();
 
   useEffect(() => {
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReducedMotion) return;
+
     const lenis = new Lenis({
       duration: 1.2,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), 
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       orientation: "vertical",
       gestureOrientation: "vertical",
       smoothWheel: true,
-      wheelMultiplier: 1.5, // Standard sensitivity
+      wheelMultiplier: 1.5,
       touchMultiplier: 1.5,
       infinite: false,
     });
 
+    let rafId = 0;
     const raf = (time: number) => {
       lenis.raf(time);
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
     };
 
-    requestAnimationFrame(raf);
+    rafId = requestAnimationFrame(raf);
 
     // Expose lenis to window for global access (like from Navbar)
     (window as unknown as LenisWindow).lenis = lenis;
@@ -54,6 +57,7 @@ export default function SmoothScrollProvider({ children }: { children: React.Rea
     window.addEventListener("hashchange", handleHashChange);
 
     return () => {
+      cancelAnimationFrame(rafId);
       lenis.destroy();
       window.removeEventListener("hashchange", handleHashChange);
       (window as unknown as LenisWindow).lenis = undefined;
