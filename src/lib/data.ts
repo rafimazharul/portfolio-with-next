@@ -1,5 +1,35 @@
 export const PROJECTS = [
   {
+    id: "hidden-wubian",
+    title: "Hidden WUBian",
+    description:
+      "An anonymous 1-to-1 campus chat web app for World University of Bangladesh students with a Turnstile-protected campus gate, interest-based matching, swipe-to-reply, emoji reactions, and peer-to-peer WebRTC push-to-talk voice.",
+    image: "/assets/hidden-wubian.png",
+    tags: ["React", "Node.js", "WebRTC", "Tailwind CSS", "Cloudflare Turnstile"],
+    liveUrl: "https://hidden-wubian.vercel.app",
+    githubUrl: "https://github.com/rafimazharul/hidden-wubian",
+  },
+  {
+    id: "dating-invitation",
+    title: "Date Invitation",
+    description:
+      "A playful interactive date invitation web app built with React and Vite, connected to a Vercel serverless function and Resend API to email confirmed date plans instantly.",
+    image: "/assets/dating-invitation.png",
+    tags: ["React", "Vite", "Tailwind CSS", "Resend", "Vercel"],
+    liveUrl: "https://dating-invitation-from-rafi.vercel.app/",
+    githubUrl: "https://github.com/rafimazharul/dating-invitation",
+  },
+  {
+    id: "smart-video-downloader",
+    title: "Smart Video Downloader",
+    description:
+      "A modern Windows desktop download manager inspired by IDM, featuring a 1–16 connection multi-segment HTTP Range engine, SQLite resume history, frosted glass UI, and a Chrome/Edge Manifest V3 browser extension.",
+    image: "/assets/smart-video-downloader.png",
+    tags: ["Electron", "React", "TypeScript", "Tailwind CSS", "SQLite"],
+    liveUrl: "https://github.com/rafimazharul/Smart-video-downloader/releases",
+    githubUrl: "https://github.com/rafimazharul/Smart-video-downloader",
+  },
+  {
     id: "fooduzzi",
     title: "Fooduzzi",
     description:
